@@ -14,7 +14,8 @@ Depending on the case, each use case may include a description, objective, detec
 
 - [`Use Cases by Finding/`](./Use%20Cases%20by%20Finding/) — Markdown playbooks organized by finding source or platform.
 - [`Mitre Attack Framework/`](./Mitre%20Attack%20Framework/) — unified MITRE ATT&CK resources in JSON and SVG formats.
-- [`index.html`](./index.html) — web portal for searching and viewing use cases.
+- [`portal/`](./portal/) — web portal for searching and viewing use cases, with its local index and Markdown renderer.
+- [`scripts/`](./scripts/) — utility scripts, including the generator for the portal index.
 
 ## MITRE ATT&CK coverage
 
@@ -39,13 +40,33 @@ Severity is explicitly specified in approximately 20% of the source use cases; f
 
 ### Web portal
 
+#### With Docker Compose
+
+Start the portal from the repository root:
+
+```bash
+docker compose up
+```
+
+Then open [http://localhost:8000/portal/](http://localhost:8000/portal/). Stop it with `Ctrl+C`, or run `docker compose down`. The repository is mounted read-only and the port is only exposed on the local machine. Docker may need to download the Python image the first time.
+
+#### Without Docker
+
 To run the portal locally, start a static web server from the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000). The portal retrieves the index and Markdown files from GitHub, so an Internet connection and access to the repository are required.
+Then open [http://localhost:8000/portal/](http://localhost:8000/portal/).
+
+The portal reads its `portal/playbooks-index.json` and the Markdown files directly from this folder, formats Markdown locally, and provides a Tag Input for combining category and keyword filters. Press Enter or comma to add a filter; matching category suggestions are available while typing, and each chip can be removed with its × button. Multiple categories match any selected category, while all keyword filters must match. It does not call GitHub or require an Internet connection. If you add or remove playbooks, regenerate the index with:
+
+```bash
+python3 scripts/generate_playbooks_index.py
+```
+
+Keep the local web server running while using the portal. Browsers block pages opened directly with `file://` from reading other local files.
 
 ![Web portal](./Mitre%20Attack%20Framework/Web%20portal.png)
 
