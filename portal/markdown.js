@@ -130,6 +130,7 @@ function renderList(lines, start) {
 function renderBlocks(lines) {
     let html = "";
     let index = 0;
+    let inSigmaRule = false;
 
     while (index < lines.length) {
         const line = lines[index];
@@ -155,13 +156,26 @@ function renderBlocks(lines) {
             const language = /^[\w+-]*$/.test(fence[2])
                 ? ` class="language-${fence[2]}"`
                 : "";
-            html += `<pre><code${language}>${escapeHtml(code.join("\n"))}</code></pre>`;
+            const renderedCode = `<pre><code${language}>${escapeHtml(code.join("\n"))}</code></pre>`;
+            html += inSigmaRule
+                ? `
+                    <div class="code-block">
+                        <div class="code-actions">
+                            <button type="button" class="code-action" data-code-action="wrap" aria-pressed="false">Wrap lines</button>
+                            <button type="button" class="code-action" data-code-action="copy">Copy</button>
+                        </div>
+                        ${renderedCode}
+                    </div>`
+                : renderedCode;
             continue;
         }
 
         const heading = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
         if (heading) {
             const level = heading[1].length;
+            if (level <= 2) {
+                inSigmaRule = level === 2 && heading[2].trim() === "Sigma Rule";
+            }
             html += `<h${level}>${renderInline(heading[2])}</h${level}>`;
             index++;
             continue;

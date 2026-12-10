@@ -358,9 +358,37 @@ button:hover{
     margin:0 0 16px;
 }
 
+#playbookBody .code-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+    margin-bottom:6px;
+}
+
+#playbookBody .code-action{
+    background:#101418;
+    color:var(--muted);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:6px 10px;
+    font-size:.8rem;
+}
+
+#playbookBody .code-action:hover,
+#playbookBody .code-action[aria-pressed="true"]{
+    color:var(--aws-orange);
+    border-color:var(--aws-orange);
+}
+
 #playbookBody pre code{
     background:none;
     padding:0;
+    white-space:pre;
+}
+
+#playbookBody pre.wrapped code{
+    white-space:pre-wrap;
+    overflow-wrap:anywhere;
 }
 
 #playbookBody code{
@@ -848,6 +876,33 @@ document
         openDocument(openButton.dataset.path);
     }
 
+});
+
+document
+.getElementById("playbookBody")
+.addEventListener("click",async event => {
+    const actionButton = event.target.closest("[data-code-action]");
+    if (!actionButton) {
+        return;
+    }
+
+    const codeBlock = actionButton.closest(".code-block");
+    const code = codeBlock.querySelector("code");
+
+    if (actionButton.dataset.codeAction === "wrap") {
+        const wrapped = codeBlock.querySelector("pre").classList.toggle("wrapped");
+        actionButton.setAttribute("aria-pressed", String(wrapped));
+        actionButton.textContent = wrapped ? "Unwrap lines" : "Wrap lines";
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(code.textContent);
+        actionButton.textContent = "Copied!";
+    } catch (error) {
+        console.error("Unable to copy code block", error);
+        actionButton.textContent = "Copy failed";
+    }
 });
 
 document
