@@ -2,6 +2,14 @@
 
 This file summarizes the changes made to the portal and project structure.
 
+## 2026-12-23 — Consolidated Playbooks and Platform Tags
+
+- Consolidated 21 repeated playbook filenames by keeping the most extensive version of each and removing 34 redundant files.
+- Added platform tags for consolidated, cross-platform playbooks, and added `Unix` tags to Linux and macOS playbooks.
+- Regenerated `portal/playbooks-index.json` with platform tags for all 1,080 indexed playbooks.
+- Updated the category counts in `README.md`.
+- Verified that no repeated Markdown filenames remain under `Use Cases by Finding/`.
+
 ## Local Portal with No External Dependencies
 
 - Removed GitHub API calls used to list playbooks and download their files.
