@@ -276,7 +276,8 @@
     "title": "Apache Struts 2 Remote Code Execution Detected CVE 2017 5638",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -680,42 +681,12 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Chrome_Extension_Installed_Outside_of_the_Webstore.md",
-    "title": "Chrome Extension Installed Outside of the Webstore",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Chrome_Extension_Installed_Outside_of_the_Webstore.md",
-    "title": "Chrome Extension Installed Outside of the Webstore",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Chrome_Extension_Installed_Outside_of_the_Webstore.md",
     "title": "Chrome Extension Installed Outside of the Webstore",
     "section": "MacOS",
     "tags": [
-      "MacOS"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Linux/Chrome_Extension_Installed_with_DevTools_Permission.md",
-    "title": "Chrome Extension Installed with DevTools Permission",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Chrome_Extension_Installed_with_DevTools_Permission.md",
-    "title": "Chrome Extension Installed with DevTools Permission",
-    "section": "Windows",
-    "tags": [
+      "Linux",
+      "MacOS",
       "Windows"
     ]
   },
@@ -724,7 +695,9 @@
     "title": "Chrome Extension Installed with DevTools Permission",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -2664,18 +2637,11 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/NetworkDevices/Exfiltration_Over_Alternative_Protocol_Detected.md",
-    "title": "Exfiltration Over Alternative Protocol Detected",
-    "section": "NetworkDevices",
-    "tags": [
-      "NetworkDevices"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/Windows/Exfiltration_Over_Alternative_Protocol_Detected.md",
     "title": "Exfiltration Over Alternative Protocol Detected",
     "section": "Windows",
     "tags": [
+      "NetworkDevices",
       "Windows"
     ]
   },
@@ -2724,7 +2690,8 @@
     "title": "Exim Remote Command Execution Detected",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -2784,42 +2751,12 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/F_Secure_File_Infection_Detected.md",
-    "title": "F Secure File Infection Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/F_Secure_File_Infection_Detected.md",
-    "title": "F Secure File Infection Detected",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/F_Secure_File_Infection_Detected.md",
     "title": "F Secure File Infection Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Linux/F_Secure_Malware_Detection.md",
-    "title": "F Secure Malware Detection",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/F_Secure_Malware_Detection.md",
-    "title": "F Secure Malware Detection",
-    "section": "Windows",
-    "tags": [
+      "Linux",
+      "MacOS",
       "Windows"
     ]
   },
@@ -2828,7 +2765,9 @@
     "title": "F Secure Malware Detection",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -2836,7 +2775,8 @@
     "title": "Fail2Ban IP Banned",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -3205,6 +3145,14 @@
     "section": "Windows",
     "tags": [
       "Windows"
+    ]
+  },
+  {
+    "path": "HISTORY.md",
+    "title": "HISTORY",
+    "section": "General",
+    "tags": [
+      "General"
     ]
   },
   {
@@ -3592,27 +3540,13 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Internal_Malware_Worm_Outburst_SIEM_Correlation_Needed.md",
-    "title": "Internal Malware Worm Outburst SIEM Correlation Needed",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Internal_Malware_Worm_Outburst_SIEM_Correlation_Needed.md",
-    "title": "Internal Malware Worm Outburst SIEM Correlation Needed",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Internal_Malware_Worm_Outburst_SIEM_Correlation_Needed.md",
     "title": "Internal Malware Worm Outburst SIEM Correlation Needed",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -3652,7 +3586,8 @@
     "title": "JunOS Security and Audit Logs Cleared",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -3936,27 +3871,13 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Malicious_Chrome_Extension_Detected.md",
-    "title": "Malicious Chrome Extension Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Malicious_Chrome_Extension_Detected.md",
-    "title": "Malicious Chrome Extension Detected",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Malicious_Chrome_Extension_Detected.md",
     "title": "Malicious Chrome Extension Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -4572,7 +4493,8 @@
     "title": "Non Existent User Login Attempt Detected",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -4656,35 +4578,14 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Outbound_SMTP_from_Non_Mail_Server_Host_Possible_Spamming_Zombie.md",
-    "title": "Outbound SMTP from Non Mail Server Host Possible Spamming Zombie",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/NetworkDevices/Outbound_SMTP_from_Non_Mail_Server_Host_Possible_Spamming_Zombie.md",
-    "title": "Outbound SMTP from Non Mail Server Host Possible Spamming Zombie",
-    "section": "NetworkDevices",
-    "tags": [
-      "NetworkDevices"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Outbound_SMTP_from_Non_Mail_Server_Host_Possible_Spamming_Zombie.md",
-    "title": "Outbound SMTP from Non Mail Server Host Possible Spamming Zombie",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Outbound_SMTP_from_Non_Mail_Server_Host_Possible_Spamming_Zombie.md",
     "title": "Outbound SMTP from Non Mail Server Host Possible Spamming Zombie",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "NetworkDevices",
+      "Windows"
     ]
   },
   {
@@ -5296,35 +5197,14 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Possible_SQL_Injection_Attack_Detected.md",
-    "title": "Possible SQL Injection Attack Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/NetworkDevices/Possible_SQL_Injection_Attack_Detected.md",
-    "title": "Possible SQL Injection Attack Detected",
-    "section": "NetworkDevices",
-    "tags": [
-      "NetworkDevices"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Possible_SQL_Injection_Attack_Detected.md",
-    "title": "Possible SQL Injection Attack Detected",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Possible_SQL_Injection_Attack_Detected.md",
     "title": "Possible SQL Injection Attack Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "NetworkDevices",
+      "Windows"
     ]
   },
   {
@@ -5376,27 +5256,13 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Potential_Phishing_Attack_Detected.md",
-    "title": "Potential Phishing Attack Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Potential_Phishing_Attack_Detected.md",
-    "title": "Potential Phishing Attack Detected",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Potential_Phishing_Attack_Detected.md",
     "title": "Potential Phishing Attack Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -6612,7 +6478,8 @@
     "title": "SSHD Connection Denied",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -6692,14 +6559,7 @@
     "title": "Successful Login Event Time Based Filtering in SIEM Needed",
     "section": "Linux",
     "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Successful_Login_Event_Time_Based_Filtering_in_SIEM_Needed.md",
-    "title": "Successful Login Event Time Based Filtering in SIEM Needed",
-    "section": "Windows",
-    "tags": [
+      "Linux",
       "Windows"
     ]
   },
@@ -7640,27 +7500,13 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/System_Time_Modification_Detected.md",
-    "title": "System Time Modification Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/System_Time_Modification_Detected.md",
-    "title": "System Time Modification Detected",
-    "section": "Windows",
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/System_Time_Modification_Detected.md",
     "title": "System Time Modification Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Windows"
     ]
   },
   {
@@ -8088,27 +7934,13 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Unix_Brute_Force_Attack_via_Non_Existent_Users.md",
-    "title": "Unix Brute Force Attack via Non Existent Users",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Unix_Brute_Force_Attack_via_Non_Existent_Users.md",
     "title": "Unix Brute Force Attack via Non Existent Users",
     "section": "MacOS",
     "tags": [
-      "MacOS"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Linux/Unix_User_Account_Deletion_Detected.md",
-    "title": "Unix User Account Deletion Detected",
-    "section": "Linux",
-    "tags": [
-      "Linux"
+      "Linux",
+      "MacOS",
+      "Unix"
     ]
   },
   {
@@ -8116,7 +7948,9 @@
     "title": "Unix User Account Deletion Detected",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Unix"
     ]
   },
   {
@@ -8220,22 +8054,8 @@
     "title": "Unusual SSH Activity Detected",
     "section": "Linux",
     "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/NetworkDevices/Unusual_SSH_Activity_Detected.md",
-    "title": "Unusual SSH Activity Detected",
-    "section": "NetworkDevices",
-    "tags": [
-      "NetworkDevices"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/Unusual_SSH_Activity_Detected.md",
-    "title": "Unusual SSH Activity Detected",
-    "section": "Windows",
-    "tags": [
+      "Linux",
+      "NetworkDevices",
       "Windows"
     ]
   },
@@ -8292,14 +8112,7 @@
     "title": "VM High Risk Vulnerability on Low Impact Assets",
     "section": "ESXi",
     "tags": [
-      "ESXi"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/VM_High_Risk_Vulnerability_on_Low_Impact_Assets.md",
-    "title": "VM High Risk Vulnerability on Low Impact Assets",
-    "section": "Windows",
-    "tags": [
+      "ESXi",
       "Windows"
     ]
   },
@@ -8308,14 +8121,7 @@
     "title": "VM High Risk Vulnerability on Medium Impact Assets",
     "section": "ESXi",
     "tags": [
-      "ESXi"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/VM_High_Risk_Vulnerability_on_Medium_Impact_Assets.md",
-    "title": "VM High Risk Vulnerability on Medium Impact Assets",
-    "section": "Windows",
-    "tags": [
+      "ESXi",
       "Windows"
     ]
   },
@@ -8332,14 +8138,7 @@
     "title": "VM Medium Risk Vulnerability on High Impact Assets",
     "section": "ESXi",
     "tags": [
-      "ESXi"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/VM_Medium_Risk_Vulnerability_on_High_Impact_Assets.md",
-    "title": "VM Medium Risk Vulnerability on High Impact Assets",
-    "section": "Windows",
-    "tags": [
+      "ESXi",
       "Windows"
     ]
   },
@@ -8348,14 +8147,7 @@
     "title": "VM Medium Risk Vulnerability on Low Impact Assets",
     "section": "ESXi",
     "tags": [
-      "ESXi"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/VM_Medium_Risk_Vulnerability_on_Low_Impact_Assets.md",
-    "title": "VM Medium Risk Vulnerability on Low Impact Assets",
-    "section": "Windows",
-    "tags": [
+      "ESXi",
       "Windows"
     ]
   },
@@ -8364,14 +8156,7 @@
     "title": "VM Medium Risk Vulnerability on Medium Impact Assets",
     "section": "ESXi",
     "tags": [
-      "ESXi"
-    ]
-  },
-  {
-    "path": "Use Cases by Finding/Windows/VM_Medium_Risk_Vulnerability_on_Medium_Impact_Assets.md",
-    "title": "VM Medium Risk Vulnerability on Medium Impact Assets",
-    "section": "Windows",
-    "tags": [
+      "ESXi",
       "Windows"
     ]
   },
@@ -8380,7 +8165,8 @@
     "title": "VMware View Planner CVE 2021 21978 Exploitation Detected",
     "section": "Linux",
     "tags": [
-      "Linux"
+      "Linux",
+      "Unix"
     ]
   },
   {
@@ -8672,19 +8458,14 @@
     ]
   },
   {
-    "path": "Use Cases by Finding/Linux/Windows_Unix_Unauthorized_DNS_or_Hosts_File_Modification.md",
-    "title": "Windows Unix Unauthorized DNS or Hosts File Modification",
-    "section": "Linux",
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
     "path": "Use Cases by Finding/MacOS/Windows_Unix_Unauthorized_DNS_or_Hosts_File_Modification.md",
     "title": "Windows Unix Unauthorized DNS or Hosts File Modification",
     "section": "MacOS",
     "tags": [
-      "MacOS"
+      "Linux",
+      "MacOS",
+      "Unix",
+      "Windows"
     ]
   },
   {

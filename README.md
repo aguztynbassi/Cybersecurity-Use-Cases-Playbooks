@@ -6,7 +6,7 @@ A collection of cybersecurity use cases designed to support the detection, inves
 
 ## Contents
 
-The collection includes more than 1,100 use cases across the following categories: `AWS GuardDuty`: 204, `Cloud`: 45, `ESXi`: 8, `Linux`: 22, `macOS`: 13, `Network Devices`: 100, `PRE`: 3, `Windows`: 718 
+The collection includes 1,079 use cases across the following categories: `AWS GuardDuty`: 204, `Cloud`: 45, `ESXi`: 8, `Linux`: 9, `macOS`: 13, `Network Devices`: 96, `PRE`: 3, `Windows`: 701
 
 Depending on the case, each use case may include a description, objective, detection logic, priority, MITRE ATT&CK mapping, investigation sources, analyst questions, false positives, and response recommendations.
 
